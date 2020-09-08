@@ -45,7 +45,7 @@
 * DDHI Named Authority Table
    The DVP-in-DDHI project will use a shared Google Spreadsheet to
    maintain the name authority file (NAF).  Agile has created the
-   table here.  Please do not alter the layout of this table: do not
+   table [[https://docs.google.com/spreadsheets/d/1TxpV7RLwplbxfSQ_So1QiN2vLbIuLnnTa7qewEu6gnw/edit#gid=0][here]].  Please do not alter the layout of this table: do not
    change the names of columns or their order  If you feel you must
    create additional columns for any reason, please consult with
    Agile.
